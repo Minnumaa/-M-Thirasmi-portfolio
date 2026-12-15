@@ -1,0 +1,20 @@
+{
+  "name": "-M-Thirasmi-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:tracking": "node test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.1.0",
+    "@fontsource/dancing-script": "^5.1.0",
+    "@fontsource/familjen-grotesk": "^5.1.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
