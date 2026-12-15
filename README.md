@@ -27,3 +27,5 @@ The included workflow (`.github/workflows/deploy.yml`) builds and publishes it.
 ## Resume button
 The Resume button currently opens a "Resume request" email. To offer a download instead, put a resume WITHOUT your phone number
 in `public/Resume.pdf` and set the button's href to `%BASE_URL%Resume.pdf` (add the `download` attribute).
+
+
