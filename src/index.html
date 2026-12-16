@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Thirasmi M — Frontend Developer</title>
+<meta name="description" content="Thirasmi M — MCA student and frontend developer." />
+<link rel="preload" as="image" href="%BASE_URL%center.webp" type="image/webp" fetchpriority="high" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232A1C15'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23BFEBF8' font-family='serif'%3ET%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+<div class="loader" id="loader"><span>Loading portrait…</span></div>
+<div class="cur-dot" id="cdot"></div><div class="cur-ring" id="cring"></div>
+
+<div class="progress" id="prog"></div>
+<nav class="pill-nav" id="nav" aria-label="Primary">
+  <button class="nav-btn" id="navBtn" type="button" aria-expanded="false" aria-controls="navLinks"><span>Menu</span><i></i></button>
+  <div class="nav-links" id="navLinks"><a href="#top">Home</a><a href="#about">About</a><a href="#experience">Education</a><a href="#work">Projects</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div>
+</nav>
+
+<main>
+  <div class="stage">
+    <section class="hero" id="top">
+      <canvas id="heroCanvas" aria-label="Animated portrait of Thirasmi that follows your cursor" role="img"></canvas>
+      <div class="hero-copy">
+        <p class="hi">Hello, I'm</p>
+        <h1 class="name">Thirasmi M</h1>
+        <p class="hero-role">MCA Student <span aria-hidden="true">|</span> Aspiring Software Developer</p>
+        <p class="bio">I'm an MCA student with a foundation in programming, web development, and database management. I enjoy building practical applications and am working towards a career in software development.</p>
+        <div class="cta">
+          <a class="pill solid" href="#work">View Projects <span class="ico"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+          <a class="pill line" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-socials" aria-label="Contact and social links">
+          <a href="https://www.linkedin.com/in/thirasmi-m-04833b280" target="_blank" rel="noopener noreferrer"><span class="social-mark" aria-hidden="true">in</span> LinkedIn</a>
+          <a href="mailto:thirasmiaadhi@gmail.com"><span class="social-mark" aria-hidden="true">✉</span> Email</a>
+          <a href="https://github.com/Minnumaa" target="_blank" rel="noopener noreferrer"><span class="social-mark" aria-hidden="true">⌘</span> GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about cream" id="about">
+      <div class="about-in">
+        <p class="kicker">About</p>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="statement" id="statement">I turn ideas into clean, responsive interfaces — thoughtful design, careful code, and a love for the small details that people feel.</p>
+            <p class="about-bio">Motivated MCA student with a strong foundation in Computer Applications from BCA. Skilled in problem-solving, programming, and database management with a keen interest in software development. Seeking an opportunity to apply my academic knowledge and technical skills in a dynamic organization while continuing to learn and grow.</p>
+          </div>
+          <div class="skill-groups" aria-label="Skills">
+            <div><h3>Programming</h3><ul class="chips-skills"><li>Python</li><li>JavaScript</li></ul></div>
+            <div><h3>Web Technologies</h3><ul class="chips-skills"><li>HTML</li><li>CSS</li><li>React.js</li><li>Front-end Development</li></ul></div>
+            <div><h3>Database</h3><ul class="chips-skills"><li>MySQL</li><li>Firebase</li><li>Supabase</li><li>SQLite</li></ul></div>
+            <div><h3>Design &amp; Prototyping</h3><ul class="chips-skills"><li>Figma</li><li>UI/UX Design</li><li>Canva</li></ul></div>
+            <div><h3>Tools</h3><ul class="chips-skills"><li>MS Word</li><li>Git</li><li>Visual Studio Code</li><li>GitHub</li></ul></div>
+            <div><h3>Soft Skills</h3><ul class="chips-skills"><li>Communication</li><li>Teamwork</li><li>Time Management</li><li>Adaptability</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="work cream" id="work">
+    <h2 class="sec-title">Projects</h2>
+    <div class="plist">
+      <article class="proj"><span class="p-num">01</span>
+        <div class="p-head"><h3>Beauty Parlor Management System</h3><ul class="tech"><li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+        <div class="p-body"><div><h4>Why I created it</h4><p>To replace manual appointment books and paper billing with one simple system that a parlor can run day to day.</p></div><div><h4>Purpose &amp; functionality</h4><p>A web-based management system that streamlines customer appointments, service tracking and billing.</p></div></div>
+      </article>
+      <article class="proj"><span class="p-num">02</span>
+        <div class="p-head"><h3>SkillSync – An Intelligent Freelance Collaboration</h3><ul class="tech"><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+        <div class="p-body"><div><h4>Why I created it</h4><p>To make freelance collaboration more trustworthy by checking skills up front instead of relying on claims alone.</p></div><div><h4>Purpose &amp; functionality</h4><p>A freelance collaboration platform with automated skill verification and project success prediction.</p></div></div>
+      </article>
+      <article class="proj"><span class="p-num">03</span>
+        <div class="p-head"><h3>E-Commerce Website UI/UX Design</h3><ul class="tech"><li>Figma</li></ul></div>
+        <div class="p-body"><div><h4>Why I created it</h4><p>To practise designing a complete online shopping experience around what a real customer needs at each step.</p></div><div><h4>Purpose &amp; functionality</h4><p>A user-friendly e-commerce website prototype featuring user sign-up, profile management, product browsing and a shopping cart.</p></div></div>
+      </article>
+      <article class="proj"><span class="p-num">04</span>
+        <div class="p-head"><h3>Photography Management Website</h3><ul class="tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+        <div class="p-body"><div><h4>Why I created it</h4><p>To give photographers a clean way to organise their work and present it to clients in one place.</p></div><div><h4>Purpose &amp; functionality</h4><p>A user-friendly website to organise, showcase and manage photo galleries and services.</p></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="exp wall" id="experience">
+    <h2 class="sec-title">Education &amp; Internship</h2>
+    <div class="tl"><div class="draw" id="tline"></div>
+      <div class="tr"><span class="ico-b"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><time>2025 – 2027</time><div><h3>Master of Computer Applications</h3><p class="org">Jamal Mohamed College (Autonomous), Trichy</p><ul><li>Currently pursuing.</li></ul></div></div>
+      <div class="tr"><span class="ico-b"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><time>2022 – 2025</time><div><h3>Bachelor of Computer Applications</h3><p class="org">JP College of Arts and Science, Tenkasi</p><ul><li>CGPA 8.0 — Distinction.</li></ul></div></div>
+      <div class="tr"><span class="ico-b"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><time>2026</time><div><h3>Cybersecurity Intern</h3><p class="org">Cyberheals Infotech</p><ul><li>Foundational knowledge of cybersecurity concepts and security best practices.</li><li>Practical exposure to security fundamentals and hands-on activities.</li><li>Stronger analytical thinking and awareness of common security risks.</li></ul></div></div>
+    </div>
+  </section>
+
+  <section class="certs wall" id="certs">
+    <h2 class="sec-title">Certifications</h2>
+    <div class="cgrid" id="cgrid"></div>
+  </section>
+
+  <section class="contact cream" id="contact">
+    <div class="c-left">
+      <div class="win" id="win"><canvas id="faceCanvas" aria-label="Portrait following your cursor" role="img"></canvas></div>
+      <p class="c-head">Let's build something together</p>
+      <a class="mail" href="mailto:thirasmiaadhi@gmail.com">thirasmiaadhi@gmail.com</a>
+      <p class="links"><a href="https://github.com/Minnumaa" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/thirasmi-m-04833b280" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      <p class="sig">Thirasmi</p>
+    </div>
+    <form class="cform" id="cform" novalidate>
+      <input class="hp" type="text" id="f-bot" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <label>Full name<input id="f-name" type="text" autocomplete="name" placeholder="Your name" /><small id="e-name"></small></label>
+      <label>Email<input id="f-email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" /><small id="e-email"></small></label>
+      <label>Subject<input id="f-subject" type="text" placeholder="Project, internship or collaboration" /><small id="e-subject"></small></label>
+      <label>Message<textarea id="f-msg" rows="4" placeholder="Tell me about your project or role…"></textarea><small id="e-msg"></small></label>
+      <button class="pill solid sub" type="submit">Send message</button>
+      <p class="fb" id="fb" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<footer class="foot">© <span id="yr">2026</span> Thirasmi M. All rights reserved.</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
