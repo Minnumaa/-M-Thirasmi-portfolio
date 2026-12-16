@@ -45,7 +45,8 @@ function makeView(canvas, mode, imgs) {
   };
   // portrait geometry: desktop nudges me right; phones centre me in the top 60%
   const geo = () => {
-    const s = (H / A.h) * (W < 820 ? 1.1 : 1), fx = W < 820 ? W / 2 : W * 0.7;
+    const compactDesktop = W >= 820 && W < 1100;
+    const s = (H / A.h) * (W < 820 ? 1.1 : 1), fx = W < 820 ? W / 2 : W * (compactDesktop ? 0.82 : 0.7);
     return { s, dx: fx - A.face[0] * s, fx, fy: A.face[1] * s };
   };
   const draw = (img) => {

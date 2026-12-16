@@ -66,8 +66,6 @@ h1,h2,h3,.kicker{font-family:var(--hf)}
 @media (hover:hover) and (pointer:fine){.has-cur,.has-cur a,.has-cur button,.has-cur li{cursor:none}}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important;scroll-behavior:auto!important}
  .cur-dot,.cur-ring{display:none}.statement .w{opacity:1}.work{height:auto;overflow:visible;padding-bottom:10vh}.track{width:auto;flex-wrap:wrap}.bar b{transform:none!important}.draw{transform:none!important}.row{font-size:clamp(48px,9vw,120px);white-space:normal}.about{position:relative;height:auto;min-height:100vh}.about-wrap{height:auto}.work{position:relative}.work-wrap{height:auto!important}.contact{height:auto;min-height:100vh}}
-@media (max-width:900px){.hero-copy{left:6vw;width:48vw}}
-
 /* scroll-driven states (set by main.js) */
 .js .tr{opacity:0;transform:translateX(-70px);transition:opacity .8s,transform .9s cubic-bezier(.22,1,.36,1)}
 .js .tr.alt{transform:translateX(70px)}.js .tr.in{opacity:1;transform:none}
